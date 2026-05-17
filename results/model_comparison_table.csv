@@ -1,0 +1,4 @@
+Experiment,Hidden Layers,Neurons,Activation Function,Epochs,Batch Size,Testing Accuracy
+Experiment 1,1,16,relu,20,32,0.9825000166893005
+Experiment 2,1,32,relu,20,32,0.9825000166893005
+Experiment 3,1,16,tanh,30,32,0.9825000166893005
